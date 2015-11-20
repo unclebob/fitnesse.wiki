@@ -21,3 +21,10 @@ Things that come to mind (Dan's mind):
 * Better distributed team collaboration
 * IDE Support
 
+-----
+Update Nov 2015:
+
+The code base has been modularised to a large extend. It's possible to hook up other test tools, such as Martin Gijsen's [PowerTools](https://github.com/MartinGijsen/PowerTools) and [JBehave](https://github.com/amolenaar/fitnesse-jbehave-test-system).
+
+IDE support has been arranged for IntelliJ: https://plugins.jetbrains.com/plugin/7908 (simply called _FitNesse_).
+
