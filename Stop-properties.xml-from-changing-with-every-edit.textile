@@ -1,3 +1,0 @@
-As a developer I want properties.xml to be relatively stable so that I don't have CM merges all the time.
-
-Strategy: Remove ModificationTime from properties.xml, and use the modification date of the content.txt (or properties.xml) file instead.
